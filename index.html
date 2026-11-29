@@ -321,6 +321,27 @@ const DEFAULT_BETS = [
       { kind:"prop", players:["Javonte Williams","Saquon Barkley"], stat:"TD", side:"over", line:0.5, odds:"-314", game:{away:"Eagles", home:"Cowboys"}, label:"Javonte Williams + Saquon Barkley · 1+ TD" }
     ]
   }
+  ,{
+    id: "fd-2026-11-29-nfl-9leg",
+    league: "nfl",
+    book: "FanDuel",
+    title: "9 leg SGP+",
+    odds: "+316",
+    note: "Profit Boost 30% (was +244) · Ravens–Texans SGP -281 · Falcons–Vikings SGP -331",
+    stake: "25.00", toWin: "79.22",
+    date: "2026-11-29",
+    legs: [
+      { kind:"h2h", stat:"REC_YDS", a:["Nico Collins","Zay Flowers"], b:["Dalton Schultz","Tank Dell"], tieWins:true, estOdds:"-610", game:{away:"Ravens", home:"Texans"}, label:"SGP: Collins + Flowers ≥ Schultz + Dell · Rec Yds" },
+      { kind:"h2h", stat:"REC_YDS", a:["Dalton Schultz","Rashod Bateman","Nico Collins"], b:["Zay Flowers"], tieWins:true, estOdds:"-610", game:{away:"Ravens", home:"Texans"}, label:"SGP: Schultz + Bateman + Collins ≥ Flowers · Rec Yds" },
+      { kind:"h2h", stat:"REC_YDS", a:["T.J. Hockenson","Justin Jefferson"], b:["Drake London"], tieWins:true, estOdds:"-708", game:{away:"Falcons", home:"Vikings"}, label:"SGP: Hockenson + Jefferson ≥ Drake London · Rec Yds" },
+      { kind:"h2h", stat:"RUSH_YDS", a:["Michael Penix Jr.","Bijan Robinson"], b:["Aaron Jones"], tieWins:true, estOdds:"-708", game:{away:"Falcons", home:"Vikings"}, label:"SGP: Penix + Bijan ≥ Aaron Jones · Rush Yds" },
+      { kind:"h2h", stat:"RUSH_YDS", a:["Braelon Allen","Ollie Gordon II"], b:["Breece Hall"], tieWins:true, odds:"-679", game:{away:"Jets", home:"Dolphins"}, label:"Braelon Allen + Ollie Gordon ≥ Breece Hall · Rush Yds" },
+      { kind:"h2h", stat:"REC_YDS", a:["Isaiah Likely","Malik Nabers"], b:["Malachi Fields","Tyler Warren"], tieWins:true, odds:"-497", game:{away:"Giants", home:"Colts"}, label:"Likely + Nabers ≥ Malachi Fields + Tyler Warren · Rec Yds" },
+      { kind:"prop", players:["Omarion Hampton","Rhamondre Stevenson"], stat:"RUSH_YDS", side:"over", line:79.5, odds:"-505", game:{away:"Patriots", home:"Chargers"}, label:"Hampton + Stevenson 80+ Rush Yds combined" },
+      { kind:"h2h", stat:"REC_YDS", a:["Christian McCaffrey","Jaxon Smith-Njigba"], b:["Zach Charbonnet","Mike Evans"], tieWins:true, odds:"-620", game:{away:"Seahawks", home:"49ers"}, label:"McCaffrey + Smith-Njigba ≥ Charbonnet + Evans · Rec Yds" },
+      { kind:"prop", players:["Jacory Croskey-Merritt","Jayden Daniels"], stat:"RUSH_YDS", side:"over", line:49.5, odds:"-779", game:{away:"Commanders", home:"Cardinals"}, label:"Croskey-Merritt + Daniels 50+ Rush Yds combined" }
+    ]
+  }
 ];
 /* Leg kinds supported:
    prop:   {kind:"prop", players:["Name"], stat:"PTS|REB|AST|3PM|STL|BLK|TO|PRA|PR|PA|RA|STOCKS", side:"over|under", line:24.5, game:{away,home}}
@@ -1215,7 +1236,7 @@ render();
 refresh();
 
 // Auto-update: every minute, check whether a newer version of this page has been published; if so, reload into it
-const BUILD = "20261126103400";
+const BUILD = "20261129092551";
 setInterval(async ()=>{
   try{
     if(location.protocol==="file:") return;
