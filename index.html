@@ -342,6 +342,29 @@ const DEFAULT_BETS = [
       { kind:"prop", players:["Jacory Croskey-Merritt","Jayden Daniels"], stat:"RUSH_YDS", side:"over", line:49.5, odds:"-779", game:{away:"Commanders", home:"Cardinals"}, label:"Croskey-Merritt + Daniels 50+ Rush Yds combined" }
     ]
   }
+  ,{
+    id: "fd-2026-12-06-nfl-big",
+    league: "nfl",
+    book: "FanDuel",
+    title: "Sunday SGP+ (12 legs shown)",
+    odds: "",
+    note: "Bills–Patriots SGP -401 · Panthers–Vikings SGP -222 · send the top of the slip for odds/stake",
+    date: "2026-12-06",
+    legs: [
+      { kind:"prop", players:["James Cook","Josh Allen"], stat:"TD", side:"over", line:0.5, estOdds:"-850", game:{away:"Bills", home:"Patriots"}, label:"SGP: Cook + Allen · 1+ TD" },
+      { kind:"h2h", stat:"RUSH_YDS", a:["Josh Allen","James Cook"], b:["Rhamondre Stevenson"], tieWins:true, estOdds:"-850", game:{away:"Bills", home:"Patriots"}, label:"SGP: Allen + Cook ≥ Rhamondre Stevenson · Rush Yds" },
+      { kind:"h2h", stat:"REC_YDS", a:["T.J. Hockenson","Justin Jefferson"], b:["Aaron Jones","Tetairoa McMillan"], tieWins:true, estOdds:"-490", game:{away:"Panthers", home:"Vikings"}, label:"SGP: Hockenson + Jefferson ≥ Aaron Jones + McMillan · Rec Yds" },
+      { kind:"ml", team:"Vikings", tieWins:true, estOdds:"-490", game:{away:"Panthers", home:"Vikings"}, label:"SGP: Vikings · Win or tie" },
+      { kind:"h2h", stat:"RUSH_YDS", a:["Dylan Sampson","Samaje Perine","Chase Brown"], b:["Quinshon Judkins"], tieWins:true, odds:"-677", game:{away:"Bengals", home:"Browns"}, label:"Sampson + Perine + Chase Brown ≥ Quinshon Judkins · Rush Yds" },
+      { kind:"h2h", stat:"REC_YDS", a:["Sam LaPorta","Amon-Ra St. Brown"], b:["Drake London"], tieWins:true, odds:"-337", game:{away:"Lions", home:"Falcons"}, label:"LaPorta + St. Brown ≥ Drake London · Rec Yds" },
+      { kind:"h2h", stat:"REC_YDS", a:["George Kittle","Mike Evans"], b:["Malik Nabers"], tieWins:true, odds:"-616", game:{away:"49ers", home:"Giants"}, label:"Kittle + Evans ≥ Malik Nabers · Rec Yds" },
+      { kind:"h2h", stat:"REC_YDS", a:["Chigoziem Okonkwo","Stefon Diggs"], b:["Carnell Tate"], tieWins:true, odds:"-374", game:{away:"Commanders", home:"Titans"}, label:"Okonkwo + Diggs ≥ Carnell Tate · Rec Yds" },
+      { kind:"h2h", stat:"RUSH_YDS", a:["Caleb Williams","Kyle Monangai","D'Andre Swift"], b:["Chris Rodriguez Jr."], tieWins:true, odds:"-594", game:{away:"Jaguars", home:"Bears"}, label:"Caleb Williams + Monangai + Swift ≥ Chris Rodriguez · Rush Yds" },
+      { kind:"h2h", stat:"REC_YDS", a:["Trey McBride","DeVonta Smith"], b:["Darius Cooper","Makai Lemon"], tieWins:true, odds:"-588", game:{away:"Eagles", home:"Cardinals"}, label:"McBride + DeVonta Smith ≥ Cooper + Lemon · Rec Yds" },
+      { kind:"prop", players:["Jonah Coleman","Ollie Gordon II","Jaylen Waddle"], stat:"TD", side:"over", line:0.5, odds:"-586", game:{away:"Dolphins", home:"Broncos"}, label:"Coleman + Gordon + Waddle · 1+ TD" },
+      { kind:"h2h", stat:"REC_YDS", a:["Dalton Schultz","Nico Collins"], b:["DK Metcalf"], tieWins:true, odds:"-868", game:{away:"Texans", home:"Steelers"}, label:"Schultz + Collins ≥ DK Metcalf · Rec Yds" }
+    ]
+  }
 ];
 /* Leg kinds supported:
    prop:   {kind:"prop", players:["Name"], stat:"PTS|REB|AST|3PM|STL|BLK|TO|PRA|PR|PA|RA|STOCKS", side:"over|under", line:24.5, game:{away,home}}
@@ -1236,7 +1259,7 @@ render();
 refresh();
 
 // Auto-update: every minute, check whether a newer version of this page has been published; if so, reload into it
-const BUILD = "20261129092551";
+const BUILD = "20261206111649";
 setInterval(async ()=>{
   try{
     if(location.protocol==="file:") return;
