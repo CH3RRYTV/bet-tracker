@@ -365,6 +365,19 @@ const DEFAULT_BETS = [
       { kind:"h2h", stat:"REC_YDS", a:["Dalton Schultz","Nico Collins"], b:["DK Metcalf"], tieWins:true, odds:"-868", game:{away:"Texans", home:"Steelers"}, label:"Schultz + Collins ≥ DK Metcalf · Rec Yds" }
     ]
   }
+  ,{
+    id: "fd-2026-12-06-hou-pit-sgp",
+    league: "nfl",
+    book: "FanDuel",
+    title: "Texans @ Steelers SGP",
+    odds: "+102",
+    stake: "125.00", toWin: "127.67",
+    date: "2026-12-06",
+    legs: [
+      { kind:"h2h", stat:"REC_YDS", a:["Dalton Schultz","Nico Collins"], b:["Pat Freiermuth","Germie Bernard"], tieWins:true, estOdds:"-238", game:{away:"Texans", home:"Steelers"}, label:"Schultz + Collins ≥ Freiermuth + Germie Bernard · Rec Yds" },
+      { kind:"ml", team:"Texans", tieWins:true, estOdds:"-238", game:{away:"Texans", home:"Steelers"}, label:"Texans · Win or tie" }
+    ]
+  }
 ];
 /* Leg kinds supported:
    prop:   {kind:"prop", players:["Name"], stat:"PTS|REB|AST|3PM|STL|BLK|TO|PRA|PR|PA|RA|STOCKS", side:"over|under", line:24.5, game:{away,home}}
@@ -1259,7 +1272,7 @@ render();
 refresh();
 
 // Auto-update: every minute, check whether a newer version of this page has been published; if so, reload into it
-const BUILD = "20261206111649";
+const BUILD = "20261206195413";
 setInterval(async ()=>{
   try{
     if(location.protocol==="file:") return;
