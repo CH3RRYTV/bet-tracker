@@ -378,6 +378,20 @@ const DEFAULT_BETS = [
       { kind:"ml", team:"Texans", tieWins:true, estOdds:"-238", game:{away:"Texans", home:"Steelers"}, label:"Texans · Win or tie" }
     ]
   }
+  ,{
+    id: "fd-2026-12-07-dal-sea-sgp",
+    league: "nfl",
+    book: "FanDuel",
+    title: "Cowboys @ Seahawks SGP",
+    odds: "-141",
+    stake: "50.00", toWin: "35.57",
+    date: "2026-12-07",
+    legs: [
+      { kind:"h2h", stat:"REC_YDS", a:["Cooper Kupp","George Pickens","CeeDee Lamb"], b:["Jaxon Smith-Njigba"], tieWins:true, estOdds:"-510", game:{away:"Cowboys", home:"Seahawks"}, label:"Kupp + Pickens + Lamb ≥ Jaxon Smith-Njigba · Rec Yds" },
+      { kind:"prop", players:["Dak Prescott"], stat:"PASS_YDS", side:"over", line:199.5, estOdds:"-510", game:{away:"Cowboys", home:"Seahawks"}, label:"Dak Prescott 200+ Pass Yds" },
+      { kind:"prop", players:["Javonte Williams","Jaxon Smith-Njigba"], stat:"TD", side:"over", line:0.5, estOdds:"-510", game:{away:"Cowboys", home:"Seahawks"}, label:"Javonte Williams + Smith-Njigba · 1+ TD" }
+    ]
+  }
 ];
 /* Leg kinds supported:
    prop:   {kind:"prop", players:["Name"], stat:"PTS|REB|AST|3PM|STL|BLK|TO|PRA|PR|PA|RA|STOCKS", side:"over|under", line:24.5, game:{away,home}}
@@ -1272,7 +1286,7 @@ render();
 refresh();
 
 // Auto-update: every minute, check whether a newer version of this page has been published; if so, reload into it
-const BUILD = "20261206195413";
+const BUILD = "20261207190736";
 setInterval(async ()=>{
   try{
     if(location.protocol==="file:") return;
