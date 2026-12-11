@@ -392,6 +392,23 @@ const DEFAULT_BETS = [
       { kind:"prop", players:["Javonte Williams","Jaxon Smith-Njigba"], stat:"TD", side:"over", line:0.5, estOdds:"-510", game:{away:"Cowboys", home:"Seahawks"}, label:"Javonte Williams + Smith-Njigba · 1+ TD" }
     ]
   }
+  ,{
+    id: "fd-2026-12-10-min-ne-sgp",
+    league: "nfl",
+    book: "FanDuel",
+    title: "Vikings @ Patriots SGP",
+    odds: "+207",
+    note: "Profit Boost 30% (was +159)",
+    stake: "50.00", toWin: "103.64",
+    date: "2026-12-10",
+    legs: [
+      { kind:"prop", players:["Kirk Cousins"], stat:"PASS_YDS", side:"over", line:189.5, estOdds:"-398", game:{away:"Vikings", home:"Patriots"}, label:"Kirk Cousins 190+ Pass Yds" },
+      { kind:"prop", players:["Jordan Mason"], stat:"RUSH_YDS", side:"over", line:24.5, estOdds:"-398", game:{away:"Vikings", home:"Patriots"}, label:"Jordan Mason 25+ Rush Yds" },
+      { kind:"prop", players:["Jordan Addison"], stat:"REC_YDS", side:"over", line:19.5, estOdds:"-398", game:{away:"Vikings", home:"Patriots"}, label:"Jordan Addison 20+ Rec Yds" },
+      { kind:"prop", players:["Demario Douglas"], stat:"REC_YDS", side:"over", line:9.5, estOdds:"-398", game:{away:"Vikings", home:"Patriots"}, label:"Demario Douglas 10+ Rec Yds" },
+      { kind:"prop", players:["Hunter Henry"], stat:"REC_YDS", side:"over", line:7.5, estOdds:"-398", game:{away:"Vikings", home:"Patriots"}, label:"Hunter Henry 8+ Rec Yds" }
+    ]
+  }
 ];
 /* Leg kinds supported:
    prop:   {kind:"prop", players:["Name"], stat:"PTS|REB|AST|3PM|STL|BLK|TO|PRA|PR|PA|RA|STOCKS", side:"over|under", line:24.5, game:{away,home}}
@@ -1286,7 +1303,7 @@ render();
 refresh();
 
 // Auto-update: every minute, check whether a newer version of this page has been published; if so, reload into it
-const BUILD = "20261207190736";
+const BUILD = "20261210190749";
 setInterval(async ()=>{
   try{
     if(location.protocol==="file:") return;
