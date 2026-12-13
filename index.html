@@ -409,6 +409,30 @@ const DEFAULT_BETS = [
       { kind:"prop", players:["Hunter Henry"], stat:"REC_YDS", side:"over", line:7.5, estOdds:"-398", game:{away:"Vikings", home:"Patriots"}, label:"Hunter Henry 8+ Rec Yds" }
     ]
   }
+  ,{
+    id: "fd-2026-12-13-nfl-13leg",
+    league: "nfl",
+    book: "FanDuel",
+    title: "13 leg SGP+",
+    odds: "+437",
+    note: "Falcons–Browns SGP -400 · Rams–49ers SGP -278 · Bills–Packers SGP -340 · send the bottom of the slip for stake/payout",
+    date: "2026-12-13",
+    legs: [
+      { kind:"prop", players:["KC Concepcion"], stat:"REC_YDS", side:"over", line:11.5, estOdds:"-847", game:{away:"Falcons", home:"Browns"}, label:"SGP: KC Concepcion 12+ Rec Yds" },
+      { kind:"h2h", stat:"REC_YDS", a:["KC Concepcion","Drake London"], b:["Harold Fannin Jr."], tieWins:true, estOdds:"-847", game:{away:"Falcons", home:"Browns"}, label:"SGP: Concepcion + London ≥ Harold Fannin · Rec Yds" },
+      { kind:"prop", players:["Blake Corum","Christian McCaffrey","George Kittle"], stat:"TD", side:"over", line:0.5, estOdds:"-602", game:{away:"Rams", home:"49ers"}, label:"SGP: Corum + McCaffrey + Kittle · 1+ TD" },
+      { kind:"h2h", stat:"REC_YDS", a:["Christian McCaffrey","George Kittle"], b:["Konata Mumpfield"], tieWins:true, estOdds:"-602", game:{away:"Rams", home:"49ers"}, label:"SGP: McCaffrey + Kittle ≥ Konata Mumpfield · Rec Yds" },
+      { kind:"h2h", stat:"RUSH_YDS", a:["Josh Allen","James Cook"], b:["Josh Jacobs"], tieWins:true, estOdds:"-727", game:{away:"Bills", home:"Packers"}, label:"SGP: Allen + Cook ≥ Josh Jacobs · Rush Yds" },
+      { kind:"h2h", stat:"REC_YDS", a:["Tucker Kraft","Dalton Kincaid","D.J. Moore"], b:["Christian Watson"], tieWins:true, estOdds:"-727", game:{away:"Bills", home:"Packers"}, label:"SGP: Kraft + Kincaid + D.J. Moore ≥ Christian Watson · Rec Yds" },
+      { kind:"prop", players:["Mark Andrews"], stat:"REC_YDS", side:"over", line:9.5, odds:"-614", game:{away:"Buccaneers", home:"Ravens"}, label:"Mark Andrews 10+ Rec Yds" },
+      { kind:"h2h", stat:"REC_YDS", a:["Chigoziem Okonkwo","Nico Collins"], b:["Stefon Diggs"], tieWins:true, odds:"-687", game:{away:"Texans", home:"Commanders"}, label:"Okonkwo + Nico Collins ≥ Stefon Diggs · Rec Yds" },
+      { kind:"teamTotal", team:"Broncos", side:"over", line:14.5, odds:"-586", game:{away:"Broncos", home:"Jets"}, label:"Broncos Over 14.5 Points" },
+      { kind:"h2h", stat:"REC_YDS", a:["Rome Odunze","Luther Burden III"], b:["Caleb Douglas"], tieWins:true, odds:"-823", game:{away:"Bears", home:"Dolphins"}, label:"Odunze + Burden ≥ Caleb Douglas · Rec Yds" },
+      { kind:"h2h", stat:"REC_YDS", a:["Jalen Coker","Tetairoa McMillan"], b:["Chris Olave"], tieWins:true, odds:"-739", game:{away:"Saints", home:"Panthers"}, label:"Coker + McMillan ≥ Chris Olave · Rec Yds" },
+      { kind:"h2h", stat:"RUSH_YDS", a:["Kenneth Walker III"], b:["Chase Brown"], tieWins:true, odds:"-992", game:{away:"Chiefs", home:"Bengals"}, label:"Kenneth Walker ≥ Chase Brown · Rush Yds" },
+      { kind:"prop", players:["Fernando Mendoza"], stat:"PASS_YDS", side:"over", line:129.5, odds:"-874", game:{away:"Chargers", home:"Raiders"}, label:"Fernando Mendoza 130+ Pass Yds" }
+    ]
+  }
 ];
 /* Leg kinds supported:
    prop:   {kind:"prop", players:["Name"], stat:"PTS|REB|AST|3PM|STL|BLK|TO|PRA|PR|PA|RA|STOCKS", side:"over|under", line:24.5, game:{away,home}}
@@ -1303,7 +1327,7 @@ render();
 refresh();
 
 // Auto-update: every minute, check whether a newer version of this page has been published; if so, reload into it
-const BUILD = "20261210190749";
+const BUILD = "20261212235402";
 setInterval(async ()=>{
   try{
     if(location.protocol==="file:") return;
